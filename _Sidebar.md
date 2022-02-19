@@ -10,3 +10,4 @@
     - [바이닐 상세](https://github.com/VinylaCrew/Vinyla_Server/wiki/%EB%B0%94%EC%9D%B4%EB%8B%90-%EC%83%81%EC%84%B8)
     - [보관함에 저장](https://github.com/VinylaCrew/Vinyla_Server/wiki/%EB%B3%B4%EA%B4%80%ED%95%A8%EC%97%90-%EC%A0%80%EC%9E%A5)
     - [내 보관함 목록 조회](https://github.com/VinylaCrew/Vinyla_Server/wiki/%EB%82%B4-%EB%B3%B4%EA%B4%80%ED%95%A8-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
+    - [바이닐 삭제](https://github.com/VinylaCrew/Vinyla_Server/wiki/%EB%B0%94%EC%9D%B4%EB%8B%90-%EC%82%AD%EC%A0%9C)
