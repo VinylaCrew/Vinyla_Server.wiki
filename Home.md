@@ -21,4 +21,4 @@
 
 ## Request
 
-### [바이닐 요청하기]()
+### [바이닐 요청하기](https://github.com/VinylaCrew/Vinyla_Server/wiki/%EB%B0%94%EC%9D%B4%EB%8B%90-%EC%9A%94%EC%B2%AD%ED%95%98%EA%B8%B0)
