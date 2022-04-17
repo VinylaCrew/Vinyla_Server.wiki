@@ -8,6 +8,7 @@
 ### [로그인](https://github.com/VinylaCrew/Vinyla_Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 ### [닉네임 중복 체크](https://github.com/VinylaCrew/Vinyla_Server/wiki/%EB%8B%89%EB%84%A4%EC%9E%84-%EC%A4%91%EB%B3%B5-%EC%B2%B4%ED%81%AC)
 ### [회원 여부 확인하기](https://github.com/VinylaCrew/Vinyla_Server/wiki/%ED%9A%8C%EC%9B%90-%EC%97%AC%EB%B6%80-%ED%99%95%EC%9D%B8%ED%95%98%EA%B8%B0)
+### [마이페이지 조회](https://github.com/VinylaCrew/Vinyla_Server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A1%B0%ED%9A%8C)
 ### [마케팅 수신동의 변경](https://github.com/VinylaCrew/Vinyla_Server/wiki/%EB%A7%88%EC%BC%80%ED%8C%85-%EC%88%98%EC%8B%A0%EB%8F%99%EC%9D%98-%EB%B3%80%EA%B2%BD)
 
 ## Vinyl
